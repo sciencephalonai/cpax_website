@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPAx  - Coming Soon | SciEncephalon AI</title>
+    <meta name="description" content="CPAx by SciEncephalon AI. Drop documents, get a complete 1040 with every schedule, credit, and all 50 states. Built for CPAs who want accuracy without data entry.">
+
+    <link rel="canonical" href="https://cpax.us/">
+    <meta property="og:title" content="CPAx  - The Tax Engine Reimagined">
+    <meta property="og:description" content="Drop documents. Get a complete 1040 with every schedule, credit, and all 50 states. Built for CPAs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cpax.us/">
+    <meta name="theme-color" content="#0076a3">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icon_sciencephalon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="neural-bg" aria-hidden="true"></canvas>
+
+    <nav class="topnav" aria-label="Primary">
+        <div class="topnav-inner">
+            <a href="#" class="topnav-brand" aria-label="CPAx home">
+                <span class="topnav-mark">CPA<span class="topnav-mark-accent">x</span></span>
+            </a>
+            <div class="topnav-meta">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="topnav-status">In development</span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="eyebrow reveal">
+                    <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="eyebrow-badge" aria-label="SciEncephalon AI  - open sciencephalon.com">
+                        <object data="assets/logo_sciencephalon.svg" type="image/svg+xml" class="eyebrow-badge-logo" aria-label="SciEncephalon AI"></object>
+                    </a>
+                    <span class="eyebrow-sep" aria-hidden="true"></span>
+                    <span class="eyebrow-text">Introducing</span>
+                </div>
+
+                <div class="logo-wrap reveal delay-1">
+                    <object data="assets/logo_cpax.svg" type="image/svg+xml" class="logo" aria-label="CPAx logo"></object>
+                </div>
+
+                <h1 class="headline reveal delay-2">
+                    The tax engine,<br>
+                    <span class="headline-accent">reimagined.</span>
+                </h1>
+
+                <p class="subhead reveal delay-3">
+                    Every schedule. Every credit. Every state.<br>
+                    Built by <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="inline-logo-link" aria-label="SciEncephalon AI  - open sciencephalon.com"><object data="assets/logo_sciencephalon.svg" type="image/svg+xml" class="inline-logo" aria-label="SciEncephalon AI"></object></a> for CPAs who demand accuracy.
+                </p>
+
+                <form class="notify reveal delay-4" id="notify-form" action="notify.html" method="GET">
+                    <div class="notify-field">
+                        <input
+                            type="email"
+                            id="notify-email"
+                            name="email"
+                            placeholder="you@firm.com"
+                            autocomplete="email"
+                            required
+                            aria-label="Email address">
+                        <button type="submit" class="notify-btn">
+                            <span class="notify-btn-label">Notify me</span>
+                            <svg class="notify-btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <p class="notify-meta" id="notify-meta">We'll write once. When CPAx is ready.</p>
+                </form>
+
+                <div class="coming-soon reveal delay-5">
+                    <span class="coming-soon-label">Launching</span>
+                    <span class="coming-soon-value">Tax Year 2026</span>
+                </div>
+            </div>
+
+            <div class="hero-scroll reveal delay-6" aria-hidden="true">
+                <span class="hero-scroll-line"></span>
+            </div>
+        </section>
+
+        <section class="pillars" aria-label="Key metrics">
+            <div class="pillars-inner">
+                <article class="pillar">
+                    <div class="pillar-figure">51</div>
+                    <div class="pillar-label">States supported</div>
+                    <div class="pillar-caption">All fifty states plus DC. Federal and state in one pass.</div>
+                </article>
+                <article class="pillar">
+                    <div class="pillar-figure">17</div>
+                    <div class="pillar-label">IRS forms filled</div>
+                    <div class="pillar-caption">1040 through Schedule SE  - print-ready PDFs, every line populated.</div>
+                </article>
+                <article class="pillar">
+                    <div class="pillar-figure">30<span class="pillar-plus">+</span></div>
+                    <div class="pillar-label">Forms computed</div>
+                    <div class="pillar-caption">Every schedule, every credit, every phaseout  - 1040 through 8960.</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="promise">
+            <div class="promise-inner">
+                <h2 class="promise-text">
+                    Every form. Every state. Every credit.
+                    <span class="promise-accent">Calculated, not estimated.</span>
+                </h2>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="footer-brand" aria-label="SciEncephalon AI  - open sciencephalon.com">
+                <object data="assets/logo_main.svg" type="image/svg+xml" class="footer-logo" aria-label="SciEncephalon AI"></object>
+            </a>
+            <div class="footer-legal">
+                <span>© 2026 <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="inline-link inline-link--muted">SciEncephalon AI</a></span>
+                <span class="footer-sep" aria-hidden="true">·</span>
+                <span>CPAx™ Tax Engine</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

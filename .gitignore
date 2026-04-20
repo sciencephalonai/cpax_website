@@ -1,0 +1,11 @@
+# Never commit credentials or private onboarding docs
+.env
+.env.*
+namecheap.pdf
+
+# macOS metadata
+.DS_Store
+
+# Editor caches
+.vscode/
+.idea/

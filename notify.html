@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the list — CPAx | SciEncephalon AI</title>
+    <meta name="description" content="Tell us about your firm. We'll let you know when CPAx is ready.">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" type="image/svg+xml" href="assets/icon_sciencephalon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-form">
+    <canvas id="neural-bg" aria-hidden="true"></canvas>
+
+    <nav class="topnav" aria-label="Primary">
+        <div class="topnav-inner">
+            <a href="index.html" class="topnav-brand" aria-label="Back to CPAx home">
+                <svg class="topnav-back" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="topnav-mark">CPA<span class="topnav-mark-accent">x</span></span>
+            </a>
+            <div class="topnav-meta">
+                <span class="dot" aria-hidden="true"></span>
+                <span class="topnav-status">Join the list</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="form-main">
+        <div class="form-shell">
+            <div class="form-head">
+                <div class="eyebrow">
+                    <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="eyebrow-badge" aria-label="SciEncephalon AI — open sciencephalon.com">
+                        <object data="assets/logo_sciencephalon.svg" type="image/svg+xml" class="eyebrow-badge-logo" aria-label="SciEncephalon AI"></object>
+                    </a>
+                </div>
+
+                <h1 class="form-headline">
+                    A few quick details.<br>
+                    <span class="headline-accent">We'll handle the rest.</span>
+                </h1>
+
+                <p class="form-subhead">
+                    Tell us about your firm so we can make sure CPAx fits the way you work.
+                </p>
+            </div>
+
+            <form
+                id="waitlist-form"
+                class="form-grid"
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                novalidate>
+
+                <!-- Web3Forms: native HTML POST, honors "redirect" on free tier, Cloudflare Turnstile handles spam invisibly -->
+                <input type="hidden" name="access_key" value="5a719f9f-9e3d-4e92-b57d-403ab1950b38">
+                <input type="hidden" name="redirect" value="https://cpax.us/thanks.html">
+                <input type="hidden" name="subject" value="CPAx Waitlist — New Signup">
+                <input type="hidden" name="from_name" value="CPAx Waitlist">
+
+                <!-- Honeypot: bots fill this, humans don't see it → Web3Forms silently drops the submission -->
+                <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0" aria-hidden="true">
+
+                <div class="field field-half">
+                    <label for="first_name">First name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="first_name" name="first_name" type="text" autocomplete="given-name" required>
+                </div>
+
+                <div class="field field-half">
+                    <label for="last_name">Last name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="last_name" name="last_name" type="text" autocomplete="family-name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </div>
+
+                <div class="field field-half">
+                    <label for="firm_name">Firm name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="firm_name" name="firm_name" type="text" autocomplete="organization" required>
+                </div>
+
+                <div class="field field-half">
+                    <label for="phone">Phone <span class="field-hint">(optional)</span></label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 (555) 123-4567">
+                </div>
+
+                <div class="field">
+                    <div class="field-label-row">
+                        <label id="states-label">States you serve <span class="req" aria-hidden="true">*</span></label>
+                        <button type="button" class="field-action" id="states-toggle-all" aria-label="Select or deselect all states">Select all</button>
+                    </div>
+                    <div class="states-grid" role="group" aria-labelledby="states-label" id="states-grid"></div>
+                    <input type="hidden" name="states_served" id="states_served" value="">
+                    <p class="field-hint field-hint--block" id="states-count">0 selected</p>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="notify-btn form-submit">
+                        <span class="notify-btn-label">Join the list</span>
+                        <svg class="notify-btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <p class="form-privacy">We'll only write about CPAx. Unsubscribe anytime.</p>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="footer-brand" aria-label="SciEncephalon AI — open sciencephalon.com">
+                <object data="assets/logo_main.svg" type="image/svg+xml" class="footer-logo" aria-label="SciEncephalon AI"></object>
+            </a>
+            <div class="footer-legal">
+                <span>© 2026 <a href="https://www.sciencephalon.com" target="_blank" rel="noopener" class="inline-link inline-link--muted">SciEncephalon AI</a></span>
+                <span class="footer-sep" aria-hidden="true">·</span>
+                <span>CPAx™ Tax Engine</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="notify.js"></script>
+</body>
+</html>

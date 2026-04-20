@@ -1,0 +1,51 @@
+<svg width="540" height="200" viewBox="0 0 540 200" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Audiowide&amp;family=Quicksand:wght@500&amp;display=swap');
+    </style>
+    <linearGradient id="cpa_grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0076a3" />
+      <stop offset="100%" stop-color="#00c2e8" />
+    </linearGradient>
+    <linearGradient id="divider_grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="rgba(0, 194, 232, 0)" />
+      <stop offset="22%" stop-color="rgba(0, 194, 232, 0.55)" />
+      <stop offset="60%" stop-color="#0076a3" />
+      <stop offset="100%" stop-color="#1a2744" />
+    </linearGradient>
+    <linearGradient id="ai_grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0076a3" />
+      <stop offset="100%" stop-color="#00c2e8" />
+    </linearGradient>
+    <linearGradient id="sci_grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0076a3" />
+      <stop offset="100%" stop-color="#00c2e8" />
+    </linearGradient>
+  </defs>
+
+  <!-- CPAx wordmark — Audiowide, letter-spacing 0.22em -->
+  <text x="270" y="85" font-family="Audiowide, sans-serif" font-size="72" text-anchor="middle" letter-spacing="0.22em">
+    <tspan fill="url(#cpa_grad)">CPA</tspan><tspan fill="#1a2744">x</tspan>
+  </text>
+
+  <!-- Gradient divider line -->
+  <rect x="70" y="108" width="400" height="2" fill="url(#divider_grad)" />
+
+  <!-- Tagline: "Tax Engine powered by" — Quicksand -->
+  <text x="270" y="140" font-family="Quicksand, sans-serif" font-size="16" font-weight="500" fill="#94a3b8" text-anchor="middle" letter-spacing="0.03em">Tax Engine powered by</text>
+
+  <!-- SciEncephalon AI lockup — entire wordmark + pill links to sciencephalon.com. target="_top" breaks out of <object> embeds. -->
+  <a xlink:href="https://www.sciencephalon.com" href="https://www.sciencephalon.com" target="_top" aria-label="SciEncephalon AI — open sciencephalon.com">
+    <!-- Invisible hit area so the whole "SciEncephalon AI" lockup is clickable, including the gap -->
+    <rect x="160" y="150" width="210" height="28" fill="transparent" style="cursor: pointer"/>
+
+    <!-- SciEncephalon wordmark, anchored at end so AI pill stays tight -->
+    <text x="312" y="168" font-family="Audiowide, sans-serif" font-size="17" text-anchor="end" letter-spacing="0.01em" style="cursor: pointer">
+      <tspan fill="url(#sci_grad)">Sci</tspan><tspan fill="#1a2744">Encephalon</tspan>
+    </text>
+
+    <!-- AI badge (pill) — 8px gap from wordmark, constant regardless of font rendering -->
+    <rect x="320" y="152" width="48" height="24" rx="12" fill="url(#ai_grad)" style="cursor: pointer"/>
+    <text x="344" y="169" font-family="Audiowide, sans-serif" font-size="13" fill="white" text-anchor="middle" letter-spacing="0.1em" style="cursor: pointer">AI</text>
+  </a>
+</svg>
